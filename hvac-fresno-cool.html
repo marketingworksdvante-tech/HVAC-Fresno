@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HVAC Fresno | Cool Down Without Burning Your Pockets | 50% Off Installation</title>
+<meta name="description" content="Fresno's #1 HVAC service. Beat the heat without breaking the bank. 50% off installation for qualifying Fresno homeowners. Free quote in 60 seconds."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --sky:#c8eeff;
+  --sky2:#a8dff5;
+  --sky3:#d6f0ff;
+  --ice:#e8f8ff;
+  --mint:#c2f0e0;
+  --mint2:#9de8cc;
+  --blue:#2a8fc4;
+  --blue2:#1a6a96;
+  --teal:#1d9e82;
+  --white:#ffffff;
+  --warm:#fff7ed;
+  --orange:#ff8c42;
+  --orange2:#e67530;
+  --dark:#1a2e3b;
+  --muted:#1e3d52;
+  --shadow:0 8px 40px rgba(42,143,196,0.15);
+}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--ice);
+  color:var(--dark);
+  font-family:'Nunito',sans-serif;
+  overflow-x:hidden;
+}
+
+/* WATERCOLOR BACKGROUND BLOBS */
+.wc-bg{
+  position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;
+}
+.blob{
+  position:absolute;border-radius:50%;filter:blur(80px);opacity:0.45;animation:drift 20s ease-in-out infinite;
+}
+.blob1{width:600px;height:600px;background:radial-gradient(circle,#b8e8ff,#d4f1ff);top:-100px;left:-150px;animation-delay:0s;}
+.blob2{width:500px;height:500px;background:radial-gradient(circle,#c2f0e0,#a8dff5);top:20%;right:-100px;animation-delay:-7s;}
+.blob3{width:400px;height:400px;background:radial-gradient(circle,#dff7ff,#c8eeff);bottom:10%;left:20%;animation-delay:-14s;}
+.blob4{width:350px;height:350px;background:radial-gradient(circle,#b6f0de,#cceeff);top:60%;right:15%;animation-delay:-5s;}
+.blob5{width:250px;height:250px;background:radial-gradient(circle,#e8fbff,#d0f4ff);top:40%;left:40%;animation-delay:-10s;}
+
+@keyframes drift{
+  0%,100%{transform:translate(0,0) scale(1);}
+  33%{transform:translate(30px,-20px) scale(1.05);}
+  66%{transform:translate(-20px,25px) scale(0.97);}
+}
+
+/* EVERYTHING ABOVE BG */
+.wrap{position:relative;z-index:1;}
+
+/* TOP STRIP */
+.strip{
+  background:linear-gradient(135deg,var(--blue2),var(--teal));
+  padding:10px 24px;
+  text-align:center;
+  font-size:13px;
+  font-weight:700;
+  color:white;
+  letter-spacing:0.04em;
+}
+.strip span{color:#ffe9a0;}
+
+/* NAV */
+nav{
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(42,143,196,0.15);
+  padding:14px 40px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:100;
+}
+.nlogo{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--blue2);}
+.nlogo span{color:var(--teal);}
+.nphone{font-size:16px;font-weight:800;color:var(--orange2);text-decoration:none;}
+.nbtn{background:linear-gradient(135deg,var(--blue),var(--teal));color:white;border:none;padding:10px 20px;font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;border-radius:50px;cursor:pointer;white-space:nowrap;}
+
+/* HERO */
+.hero{
+  min-height:90vh;
+  padding:80px 40px 60px;
+  display:flex;align-items:center;
+}
+.hero-inner{
+  max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+}
+
+/* HERO TEXT */
+.htag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(42,143,196,0.1);
+  border:1px solid rgba(42,143,196,0.2);
+  color:var(--blue2);
+  font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  padding:6px 14px;border-radius:50px;margin-bottom:20px;
+}
+.htag::before{content:'❄️';}
+h1{
+  font-family:'Fraunces',serif;
+  font-size:clamp(38px,5vw,64px);
+  font-weight:900;line-height:1.0;
+  color:var(--dark);margin-bottom:10px;
+}
+h1 em{font-style:italic;color:var(--blue2);}
+h1 .hot{color:var(--orange);}
+.hero-sub{
+  font-size:17px;font-weight:400;
+  color:var(--muted);line-height:1.75;
+  margin-bottom:28px;
+  font-family:'Fraunces',serif;font-style:italic;
+}
+
+/* DEAL BADGE */
+.deal-badge{
+  background:linear-gradient(135deg,var(--orange),var(--orange2));
+  border-radius:16px;
+  padding:20px 24px;
+  margin-bottom:28px;
+  position:relative;overflow:hidden;
+}
+.deal-badge::before{
+  content:'';position:absolute;top:-30px;right:-30px;width:120px;height:120px;
+  background:rgba(255,255,255,0.1);border-radius:50%;
+}
+.db-tag{font-size:11px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:4px;}
+.db-main{font-family:'Fraunces',serif;font-size:32px;font-weight:900;color:white;line-height:1;margin-bottom:4px;}
+.db-sub{font-size:13px;color:rgba(255,255,255,0.85);line-height:1.5;}
+
+/* TRUST PILLS */
+.trust-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+.tpill{
+  background:rgba(255,255,255,0.8);
+  border:1px solid rgba(42,143,196,0.2);
+  border-radius:50px;
+  padding:7px 14px;font-size:12px;font-weight:700;color:var(--blue2);
+  display:flex;align-items:center;gap:5px;
+}
+
+/* CTA ROW */
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-main{
+  background:linear-gradient(135deg,var(--blue),var(--teal));
+  color:white;border:none;padding:16px 28px;
+  font-family:'Nunito',sans-serif;font-size:14px;font-weight:800;
+  border-radius:50px;cursor:pointer;text-decoration:none;display:inline-block;
+  box-shadow:0 8px 24px rgba(42,143,196,0.3);
+  transition:all 0.2s;
+}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(42,143,196,0.4);}
+.btn-call{
+  background:white;color:var(--orange2);
+  border:2px solid var(--orange);
+  padding:16px 24px;
+  font-family:'Nunito',sans-serif;font-size:14px;font-weight:800;
+  border-radius:50px;cursor:pointer;text-decoration:none;display:inline-block;
+  transition:all 0.2s;
+}
+.btn-call:hover{background:var(--warm);}
+
+/* HERO FORM */
+.hero-form{
+  background:rgba(255,255,255,0.92);
+  backdrop-filter:blur(20px);
+  border-radius:24px;
+  padding:36px;
+  box-shadow:0 20px 60px rgba(42,143,196,0.2);
+  border:1px solid rgba(42,143,196,0.12);
+}
+.hf-eyebrow{
+  font-size:11px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--teal);margin-bottom:6px;
+}
+.hf-title{font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--dark);margin-bottom:4px;line-height:1.1;}
+.hf-title em{font-style:italic;color:var(--blue2);}
+.hf-sub{font-size:13px;color:var(--muted);margin-bottom:22px;line-height:1.6;}
+
+.fi{
+  width:100%;
+  background:var(--ice);
+  border:1.5px solid rgba(42,143,196,0.2);
+  border-radius:12px;
+  color:var(--dark);padding:13px 16px;
+  font-family:'Nunito',sans-serif;font-size:14px;
+  outline:none;margin-bottom:10px;
+  transition:border-color 0.2s,background 0.2s;
+}
+.fi::placeholder{color:#9ab4c0;}
+.fi:focus{border-color:var(--blue);background:white;}
+.fsel{
+  width:100%;
+  background:var(--ice);
+  border:1.5px solid rgba(42,143,196,0.2);
+  border-radius:12px;
+  color:var(--muted);padding:13px 16px;
+  font-family:'Nunito',sans-serif;font-size:14px;
+  outline:none;margin-bottom:10px;cursor:pointer;
+}
+.fsel:focus{border-color:var(--blue);}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+
+.sbtn{
+  width:100%;
+  background:linear-gradient(135deg,var(--orange),var(--orange2));
+  color:white;border:none;
+  padding:17px;border-radius:50px;
+  font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;
+  cursor:pointer;transition:all 0.2s;
+  box-shadow:0 8px 24px rgba(255,140,66,0.3);
+  margin-top:4px;
+}
+.sbtn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,140,66,0.4);}
+.sbtn:disabled{opacity:0.5;cursor:not-allowed;transform:none;}
+
+.fnote{font-size:11px;color:var(--muted);text-align:center;margin-top:10px;line-height:1.5;}
+
+.hf-success{display:none;text-align:center;padding:24px 0;}
+.hfs-icon{font-size:52px;margin-bottom:14px;}
+.hfs-title{font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--teal);margin-bottom:8px;}
+.hfs-sub{font-size:13px;color:var(--muted);line-height:1.7;}
+
+/* CARE SECTION */
+.care{padding:80px 40px;background:transparent;}
+.care-inner{max-width:1000px;margin:0 auto;text-align:center;}
+.sec-eyebrow{
+  font-size:11px;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--teal);margin-bottom:14px;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+}
+.sec-eyebrow::before,.sec-eyebrow::after{content:'';display:block;width:30px;height:1px;background:var(--teal);}
+.sec-h2{font-family:'Fraunces',serif;font-size:clamp(28px,4vw,46px);font-weight:900;line-height:1.05;margin-bottom:16px;color:var(--dark);}
+.sec-h2 em{font-style:italic;color:var(--blue2);}
+.sec-sub{font-size:16px;color:var(--muted);line-height:1.75;max-width:620px;margin:0 auto 48px;}
+
+/* CARE CARDS */
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.care-card{
+  background:rgba(255,255,255,0.85);
+  border-radius:20px;
+  padding:30px 24px;
+  border:1px solid rgba(42,143,196,0.12);
+  box-shadow:var(--shadow);
+  transition:transform 0.3s,box-shadow 0.3s;
+  text-align:left;
+}
+.care-card:hover{transform:translateY(-6px);box-shadow:0 16px 50px rgba(42,143,196,0.2);}
+.cc-icon{font-size:40px;margin-bottom:16px;}
+.cc-title{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--dark);margin-bottom:8px;}
+.cc-desc{font-size:13px;color:var(--muted);line-height:1.75;}
+
+/* HEAT SECTION */
+.heat{
+  padding:80px 40px;
+  background:linear-gradient(160deg,rgba(255,140,66,0.08),rgba(255,140,66,0.04));
+}
+.heat-inner{max-width:1000px;margin:0 auto;}
+.heat-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:48px;}
+.heat-stats{display:flex;flex-direction:column;gap:16px;}
+.hstat{
+  background:rgba(255,255,255,0.85);
+  border-radius:16px;
+  padding:22px 24px;
+  border-left:4px solid var(--orange);
+  box-shadow:var(--shadow);
+}
+.hstat-num{font-family:'Fraunces',serif;font-size:44px;font-weight:900;color:var(--orange);line-height:1;margin-bottom:4px;}
+.hstat-num span{font-size:28px;}
+.hstat-label{font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);}
+.hstat-desc{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5;}
+
+.heat-right{}
+.heat-quote{
+  font-family:'Fraunces',serif;font-style:italic;
+  font-size:clamp(24px,3vw,36px);font-weight:300;
+  line-height:1.3;color:var(--dark);margin-bottom:24px;
+}
+.heat-quote strong{font-weight:900;color:var(--orange);font-style:normal;}
+.heat-body{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:28px;}
+
+/* OFFER SECTION */
+.offer{padding:80px 40px;background:transparent;}
+.offer-inner{max-width:900px;margin:0 auto;}
+.offer-card{
+  background:linear-gradient(135deg,var(--blue2),var(--teal));
+  border-radius:28px;
+  padding:56px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.offer-card::before{
+  content:'❄️';
+  position:absolute;font-size:200px;opacity:0.06;
+  top:-40px;right:-40px;
+}
+.offer-card::after{
+  content:'❄️';
+  position:absolute;font-size:150px;opacity:0.06;
+  bottom:-30px;left:-20px;
+}
+.oc-tag{
+  display:inline-block;
+  background:rgba(255,255,255,0.2);
+  color:white;
+  font-size:11px;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;
+  padding:6px 16px;border-radius:50px;margin-bottom:20px;
+}
+.oc-title{font-family:'Fraunces',serif;font-size:clamp(36px,5vw,64px);font-weight:900;color:white;line-height:1;margin-bottom:12px;}
+.oc-title em{font-style:italic;color:#ffe9a0;}
+.oc-sub{font-size:17px;color:rgba(255,255,255,0.8);line-height:1.65;margin-bottom:32px;max-width:560px;margin-left:auto;margin-right:auto;}
+.oc-btn{
+  background:white;color:var(--blue2);
+  border:none;padding:18px 40px;
+  font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;
+  border-radius:50px;cursor:pointer;
+  box-shadow:0 8px 28px rgba(0,0,0,0.2);
+  transition:all 0.2s;
+  margin-bottom:12px;
+}
+.oc-btn:hover{transform:translateY(-3px);}
+.oc-note{font-size:12px;color:rgba(255,255,255,0.55);}
+
+/* REVIEWS */
+.reviews{padding:80px 40px;background:transparent;}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;}
+.rev-card{
+  background:rgba(255,255,255,0.85);
+  border-radius:20px;padding:28px;
+  border:1px solid rgba(42,143,196,0.1);
+  box-shadow:var(--shadow);
+  transition:transform 0.3s;
+}
+.rev-card:hover{transform:translateY(-4px);}
+.rev-stars{color:var(--orange);font-size:16px;letter-spacing:2px;margin-bottom:14px;}
+.rev-text{
+  font-family:'Fraunces',serif;font-style:italic;
+  font-size:15px;line-height:1.75;color:var(--dark);margin-bottom:16px;
+}
+.rev-name{font-size:14px;font-weight:700;color:var(--dark);}
+.rev-loc{font-size:12px;color:var(--muted);margin-top:2px;}
+
+/* CTA BAND */
+.cta-band{
+  padding:80px 40px;
+  background:linear-gradient(160deg,rgba(194,240,224,0.6),rgba(168,223,245,0.6));
+  text-align:center;
+  border-top:1px solid rgba(42,143,196,0.15);
+  border-bottom:1px solid rgba(42,143,196,0.15);
+}
+.cta-h2{font-family:'Fraunces',serif;font-size:clamp(28px,4vw,48px);font-weight:900;color:var(--dark);margin-bottom:12px;line-height:1.05;}
+.cta-h2 em{font-style:italic;color:var(--blue2);}
+.cta-sub{font-size:16px;color:var(--muted);margin-bottom:36px;line-height:1.65;}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+
+/* FOOTER */
+footer{
+  background:var(--dark);padding:48px 40px 28px;
+}
+.footer-inner{max-width:1000px;margin:0 auto;}
+.fbrand{font-family:'Fraunces',serif;font-size:22px;color:white;margin-bottom:4px;}
+.ftag{font-size:12px;color:rgba(255,255,255,0.3);margin-bottom:10px;}
+.fdesc{font-size:13px;color:rgba(255,255,255,0.35);line-height:1.7;max-width:340px;margin-bottom:12px;}
+.fphone{font-size:17px;font-weight:800;color:var(--orange);text-decoration:none;}
+.fbot{border-top:1px solid rgba(255,255,255,0.06);padding-top:18px;margin-top:36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+.fcopy{font-size:12px;color:rgba(255,255,255,0.2);}
+
+.disclaimer{background:rgba(42,143,196,0.06);padding:18px 40px;text-align:center;}
+.disclaimer p{font-size:11px;color:var(--muted);max-width:780px;margin:0 auto;line-height:1.7;}
+
+/* STICKY MOB CTA */
+.mob-sticky{
+  display:none;position:fixed;bottom:0;left:0;right:0;z-index:88;
+  background:linear-gradient(135deg,var(--orange),var(--orange2));
+  color:white;padding:18px;text-align:center;
+  font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;
+  text-decoration:none;letter-spacing:0.02em;
+}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(26,46,59,0.88);z-index:999;align-items:center;justify-content:center;padding:20px;}
+.modal-overlay.open{display:flex;}
+.modal-box{background:white;width:100%;max-width:480px;border-radius:24px;overflow:hidden;animation:popIn 0.3s ease;}
+.modal-close{position:absolute;top:16px;right:20px;background:none;border:none;color:rgba(255,255,255,0.7);font-size:22px;cursor:pointer;z-index:2;}
+.mhead{background:linear-gradient(135deg,var(--blue2),var(--teal));padding:28px 32px;position:relative;}
+.mhead-title{font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:white;line-height:1.2;}
+.mhead-title em{font-style:italic;color:#ffe9a0;}
+.mhead-sub{font-size:12px;color:rgba(255,255,255,0.55);margin-top:5px;}
+.mbody{padding:28px 32px;}
+.msuccess{display:none;padding:48px 32px;text-align:center;}
+.ms-icon{font-size:52px;margin-bottom:16px;}
+.ms-title{font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--teal);margin-bottom:8px;}
+.ms-sub{font-size:13px;color:var(--muted);line-height:1.7;}
+
+@keyframes popIn{from{opacity:0;transform:scale(0.94) translateY(10px);}to{opacity:1;transform:scale(1) translateY(0);}}
+
+@media(max-width:900px){
+  .hero-inner,.heat-grid{grid-template-columns:1fr;}
+  .care-grid,.rev-grid{grid-template-columns:1fr;}
+  nav{padding:14px 20px;}
+  .nlinks{display:none;}
+  .hero{padding:52px 20px 40px;min-height:auto;}
+  .care,.heat,.offer,.reviews,.cta-band{padding:56px 20px;}
+  .offer-card{padding:36px 24px;}
+  .mob-sticky{display:block;}
+  .frow{grid-template-columns:1fr;}
+}
+@media(max-width:580px){
+  .heat-stats{gap:12px;}
+  .hstat-num{font-size:36px;}
+}
+</style>
+</head>
+<body>
+
+<!-- WATERCOLOR BACKGROUND -->
+<div class="wc-bg">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="blob blob4"></div>
+  <div class="blob blob5"></div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal-box">
+    <div class="mhead">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="mhead-title">Get Your <em>Free Quote</em> + 50% Off</div>
+      <div class="mhead-sub">Fresno homeowners only · No obligation · Takes 60 seconds</div>
+    </div>
+    <div class="mbody" id="modal-body">
+      <div class="frow">
+        <input class="fi" id="mn" placeholder="Your Full Name *"/>
+        <input class="fi" id="mp" placeholder="Phone Number *" type="tel"/>
+      </div>
+      <input class="fi" id="mz" placeholder="Zip Code *"/>
+      <select class="fsel" id="mc">
+        <option value="">Your City</option>
+        <option>Fresno</option>
+        <option>Clovis</option>
+        <option>Madera</option>
+        <option>Sanger</option>
+        <option>Other Central Valley</option>
+      </select>
+      <select class="fsel" id="ms">
+        <option value="">What Do You Need?</option>
+        <option>AC Installation (New Unit)</option>
+        <option>AC Repair / Not Cooling</option>
+        <option>Heating System</option>
+        <option>Tune-Up / Maintenance</option>
+        <option>Full HVAC System Replacement</option>
+        <option>Not Sure — Need Inspection</option>
+      </select>
+      <button class="sbtn" id="msub" onclick="submitModal()">Claim My 50% Off & Free Quote →</button>
+      <p class="fnote">🔒 We never spam. Your info goes directly to a licensed local HVAC contractor.</p>
+    </div>
+    <div class="msuccess" id="modal-success">
+      <div class="ms-icon">❄️</div>
+      <div class="ms-title">You're on the list!</div>
+      <div class="ms-sub">A licensed Fresno HVAC specialist will call you within 30 minutes to confirm your free quote and 50% off discount.<br/><br/>Questions? Call us now:<br/><a href="tel:9515054671" style="color:var(--blue2);font-weight:800;">(951) 505-4671</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- TOP STRIP -->
+<div class="strip">
+  ❄️ Limited Offer: <span>50% Off HVAC Installation</span> for Qualifying Fresno Homeowners — Spots Are Limited
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nlogo">Cool<span>Air</span> Fresno</div>
+  <a href="tel:9515054671" class="nphone">📞 (951) 505-4671</a>
+  <button class="nbtn" onclick="openModal()">Get 50% Off Now</button>
+</nav>
+
+<div class="wrap">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="htag">Fresno's #1 HVAC Service</div>
+      <h1>Cool Down.<br/><em>Without</em><br/>Burning Your<br/><span class="hot">Pockets.</span></h1>
+      <p class="hero-sub">Fresno summers hit 115°. Your AC shouldn't be the reason you're stressed. We're here to help — real people, fair prices, and a deal that actually makes sense.</p>
+
+      <div class="deal-badge">
+        <div class="db-tag">🎉 Right Now Only</div>
+        <div class="db-main">50% Off Installation</div>
+        <div class="db-sub">For qualifying Fresno homeowners. We know the heat isn't fair — so we made the price fair instead.</div>
+      </div>
+
+      <div class="trust-row">
+        <span class="tpill">❄️ Same-Day Service</span>
+        <span class="tpill">✓ Licensed & Insured</span>
+        <span class="tpill">🏠 Fresno Local</span>
+        <span class="tpill">⭐ Free Quote</span>
+      </div>
+
+      <div class="hero-cta">
+        <button class="btn-main" onclick="openModal()">Claim My 50% Off →</button>
+        <a href="tel:9515054671" class="btn-call">📞 Call Now</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="hero-form">
+        <div id="hf-wrap">
+          <div class="hf-eyebrow">Free Quote · Zero Obligation</div>
+          <div class="hf-title">How Much Could You <em>Save Today?</em></div>
+          <div class="hf-sub">Fill out below and a local Fresno HVAC specialist will call you within 30 minutes with your free quote and half-off discount.</div>
+          <input class="fi" id="hn" placeholder="Your Full Name *"/>
+          <input class="fi" id="hp" placeholder="Phone Number *" type="tel"/>
+          <input class="fi" id="hz" placeholder="Zip Code *"/>
+          <select class="fsel" id="hc">
+            <option value="">Your City</option>
+            <option>Fresno</option>
+            <option>Clovis</option>
+            <option>Madera</option>
+            <option>Sanger</option>
+            <option>Other Central Valley</option>
+          </select>
+          <select class="fsel" id="hs">
+            <option value="">What Do You Need?</option>
+            <option>AC Installation (New Unit)</option>
+            <option>AC Repair / Not Cooling</option>
+            <option>Heating System</option>
+            <option>Tune-Up / Maintenance</option>
+            <option>Full HVAC System Replacement</option>
+            <option>Not Sure — Need Inspection</option>
+          </select>
+          <button class="sbtn" id="hsub" onclick="submitHero()">Get My Free Quote + 50% Off →</button>
+          <p class="fnote">🔒 No spam. Goes straight to a licensed local contractor.</p>
+        </div>
+        <div class="hf-success" id="hf-success">
+          <div class="hfs-icon">❄️</div>
+          <div class="hfs-title">You're All Set!</div>
+          <div class="hfs-sub">A Fresno HVAC specialist will call you within 30 minutes.<br/><br/>For immediate help:<br/><strong style="color:var(--blue2);">(951) 505-4671</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WE CARE SECTION -->
+<section class="care">
+  <div class="care-inner">
+    <div class="sec-eyebrow">We Mean It</div>
+    <h2 class="sec-h2">This Heat Isn't Fair.<br/><em>So We Made the Price Fair.</em></h2>
+    <p class="sec-sub">We're a local team. We know what Fresno summers feel like. We know what the bills look like. That's why we built a service around actually helping families — not just making a sale.</p>
+    <div class="care-grid">
+      <div class="care-card">
+        <div class="cc-icon">🌡️</div>
+        <div class="cc-title">Fresno Gets It Worse</div>
+        <div class="cc-desc">115° summers. Triple-digit heat for months at a time. Your home should be a refuge — not another source of stress. We've been cooling Fresno homes for years and we take that seriously.</div>
+      </div>
+      <div class="care-card">
+        <div class="cc-icon">💰</div>
+        <div class="cc-title">No Hidden Fees. Ever.</div>
+        <div class="cc-desc">We quote it straight and charge what we say. No surprise add-ons at the end. No pressure to upsell. Just an honest price from an honest team — and right now, that price is 50% off.</div>
+      </div>
+      <div class="care-card">
+        <div class="cc-icon">⚡</div>
+        <div class="cc-title">Fast Because We Know Urgency</div>
+        <div class="cc-desc">When your AC goes out in Fresno in July, it's not a "schedule for next week" situation. We offer same-day service because we know waiting isn't an option when it's 107° inside your house.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HEAT SECTION -->
+<section class="heat">
+  <div class="heat-inner">
+    <div class="sec-eyebrow">The Reality</div>
+    <h2 class="sec-h2" style="text-align:center;">Fresno Is One of the <em>Hottest Cities</em> in America</h2>
+    <div class="heat-grid">
+      <div class="heat-stats">
+        <div class="hstat">
+          <div class="hstat-num">115<span>°F</span></div>
+          <div class="hstat-label">Peak Summer Temps</div>
+          <div class="hstat-desc">Fresno regularly hits extreme heat — some of the highest temperatures of any major US city.</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">100<span>+</span></div>
+          <div class="hstat-label">Days Over 100° Per Year</div>
+          <div class="hstat-desc">Your AC isn't a luxury here. It's a necessity. And it needs to work when you need it most.</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">50<span>%</span></div>
+          <div class="hstat-label">Off Installation — Right Now</div>
+          <div class="hstat-desc">Because we believe every Fresno family deserves a cool home without an impossible bill.</div>
+        </div>
+      </div>
+      <div class="heat-right">
+        <p class="heat-quote">"The heat in Fresno is <strong>relentless.</strong> Your AC system shouldn't be a luxury only some people can afford."</p>
+        <p class="heat-body">We started this company because we watched too many families in the Central Valley go without reliable cooling because the upfront cost was just too much. So we cut it in half. No gimmicks. No fine print. Just a fair deal for people who need it.</p>
+        <button class="btn-main" onclick="openModal()">Claim My 50% Off Now →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER SECTION -->
+<section class="offer">
+  <div class="offer-inner">
+    <div class="offer-card">
+      <div class="oc-tag">⏳ Limited Time Offer</div>
+      <div class="oc-title">50% Off<br/><em>Installation</em></div>
+      <div class="oc-sub">For qualifying Fresno and Central Valley homeowners. Get a brand new, energy-efficient AC system installed at half the cost. Cooler home, lower bills, zero regrets.</div>
+      <button class="oc-btn" onclick="openModal()">Claim My 50% Off — Free Quote →</button>
+      <div class="oc-note">No obligation. A specialist calls you within 30 minutes.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="sec-eyebrow">Real Fresno Homeowners</div>
+    <h2 class="sec-h2" style="text-align:center;">They Were Hot Too.<br/><em>Now They're Not.</em></h2>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"My house was hitting 95° inside before they came. They were here the same day I called, installed everything, and I paid half of what I expected. Honest people."</p>
+        <div class="rev-name">Maria R.</div>
+        <div class="rev-loc">Fresno, CA</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"I've been putting off replacing my old unit for three summers because I couldn't afford it. The 50% off deal was real — I checked. My family finally has a cool home."</p>
+        <div class="rev-name">James T.</div>
+        <div class="rev-loc">Clovis, CA</div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">"Didn't feel like a sales pitch at all. They explained everything, gave me a straight quote, and showed up on time. This is how every contractor should operate."</p>
+        <div class="rev-name">Sandra M.</div>
+        <div class="rev-loc">Fresno, CA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <h2 class="cta-h2">The Breeze You've Been<br/><em>Waiting For Is One Call Away</em></h2>
+  <p class="cta-sub">Don't spend another summer sweating it out. Get your free quote today and lock in 50% off installation.</p>
+  <div class="cta-btns">
+    <button class="btn-main" onclick="openModal()">Get My Free Quote + 50% Off →</button>
+    <a href="tel:9515054671" class="btn-call">📞 (951) 505-4671</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="fbrand">CoolAir Fresno</div>
+    <div class="ftag">Licensed HVAC · Fresno & Central Valley, CA</div>
+    <p class="fdesc">Helping Fresno homeowners stay cool without breaking the bank. Serving Fresno, Clovis, Madera, Sanger, and all of Central Valley.</p>
+    <a href="tel:9515054671" class="fphone">(951) 505-4671</a>
+    <div class="fbot">
+      <div class="fcopy">© 2025 CoolAir Fresno. All Rights Reserved.</div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.2);">❄️ Keeping Fresno Cool</div>
+    </div>
+  </div>
+</footer>
+
+<div class="disclaimer">
+  <p>* 50% off installation offer is available to qualifying homeowners in the Fresno and Central Valley area. Discount applies to new AC/HVAC system installation only. Subject to eligibility verification, equipment availability, and contractor scheduling. Free quote includes in-home or phone assessment. We are an independent lead generation and referral service. Individual pricing may vary based on home size and system requirements.</p>
+</div>
+
+</div><!-- end .wrap -->
+
+<a href="tel:9515054671" class="mob-sticky">❄️ Claim 50% Off — Call Now (951) 505-4671</a>
+
+<script>
+const ZAPIER = "https://hooks.zapier.com/hooks/catch/27593826/4yj9qiu/";
+
+function openModal(){
+  document.getElementById('modal').classList.add('open');
+  setTimeout(()=>document.getElementById('mn').focus(),100);
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+  setTimeout(()=>{
+    document.getElementById('modal-body').style.display='block';
+    document.getElementById('modal-success').style.display='none';
+    document.getElementById('msub').disabled=false;
+    document.getElementById('msub').textContent='Claim My 50% Off & Free Quote →';
+    ['mn','mp','mz'].forEach(id=>document.getElementById(id).value='');
+  },300);
+}
+document.getElementById('modal').addEventListener('click',e=>{
+  if(e.target===document.getElementById('modal'))closeModal();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+async function submitModal(){
+  const n=document.getElementById('mn').value.trim();
+  const p=document.getElementById('mp').value.trim();
+  const z=document.getElementById('mz').value.trim();
+  if(!n||!p||!z){alert('Please enter your name, phone, and zip code.');return;}
+  const btn=document.getElementById('msub');
+  btn.disabled=true;btn.textContent='Getting Your Quote...';
+  await zap({name:n,phone:p,zip:z,city:document.getElementById('mc').value,service:document.getElementById('ms').value,form:'modal',source:'HVAC Fresno Cool EN'});
+  document.getElementById('modal-body').style.display='none';
+  document.getElementById('modal-success').style.display='block';
+}
+
+async function submitHero(){
+  const n=document.getElementById('hn').value.trim();
+  const p=document.getElementById('hp').value.trim();
+  const z=document.getElementById('hz').value.trim();
+  if(!n||!p||!z){alert('Please enter your name, phone, and zip code.');return;}
+  const btn=document.getElementById('hsub');
+  btn.disabled=true;btn.textContent='Getting Your Quote...';
+  await zap({name:n,phone:p,zip:z,city:document.getElementById('hc').value,service:document.getElementById('hs').value,form:'hero',source:'HVAC Fresno Cool EN'});
+  document.getElementById('hf-wrap').style.display='none';
+  document.getElementById('hf-success').style.display='block';
+}
+
+async function zap(data){
+  try{
+    await fetch(ZAPIER,{
+      method:'POST',mode:'no-cors',
+      headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({...data,timestamp:new Date().toISOString()})
+    });
+  }catch(e){console.log(e);}
+}
+</script>
+</body>
+</html>
